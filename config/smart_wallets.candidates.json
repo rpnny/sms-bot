@@ -1,76 +1,86 @@
 {
-  "_comment": "auto-discovered 2026-11-02T08:54:54.974Z via gmgn-cli — review before merging into smart_wallets.json",
+  "_comment": "auto-discovered 2026-11-09T09:10:57.670Z via gmgn-cli — review before merging into smart_wallets.json",
   "source": "gmgn smartmoney + kol feeds",
   "wallets": [
     {
-      "address": "97K6nsFhBWDKwQf6heDDhDtsCRC4779LPHSFZkc2zqK4",
+      "address": "4sAUSQFdvWRBxR8UoLBYbw8CcXuwXWxnN8pXa4mtm5nU",
       "label": "gmgn-1",
-      "note": "tags=kol|wash_trader|gmgn_go|arbitrager|gmgn buys=55 tokens=5 volumeUsd=98"
+      "note": "tags=wash_trader|trojan|axiom|kol|gmgn_go|padre|arbitrager|top_followed|top_renamed|gmgn buys=25 tokens=10 volumeUsd=1726"
     },
     {
-      "address": "72tAZjqymv4J2KHDPd3rzFkPL78tj556K32BJgBmBu5D",
+      "address": "FKfQ2CDzZn24b5zziNh5fGja5Kd4z7DvaBmDnBjbapMc",
       "label": "gmgn-2",
-      "note": "tags=- buys=6 tokens=4 volumeUsd=860"
+      "note": "tags=- buys=11 tokens=6 volumeUsd=1654"
     },
     {
-      "address": "719sfKUjiMThumTt2u39VMGn612BZyCcwbM5Pe8SqFYz",
+      "address": "97K6nsFhBWDKwQf6heDDhDtsCRC4779LPHSFZkc2zqK4",
       "label": "gmgn-3",
-      "note": "tags=bullx|kol|app_smart_money|gmgn_go|axiom|arbitrager|top_renamed|top_followed|padre buys=4 tokens=4 volumeUsd=317"
+      "note": "tags=kol|wash_trader|gmgn_go|arbitrager|gmgn buys=6 tokens=4 volumeUsd=690"
     },
     {
-      "address": "69z4qTgQ5DBRTJvnQzx2h8jZhNsv5UgADotEwwKUm2JS",
+      "address": "E7gozEiAPNhpJsdS52amhhN2XCAqLZa7WPrhyR6C8o4S",
       "label": "gmgn-4",
-      "note": "tags=bluechip_owner|kol|wash_trader|arbitrager|gmgn_go|gmgn buys=6 tokens=3 volumeUsd=337"
+      "note": "tags=kol|axiom|arbitrager buys=7 tokens=3 volumeUsd=9482"
     },
     {
-      "address": "41uh7g1DxYaYXdtjBiYCHcgBniV9Wx57b7HU7RXmx1Gg",
+      "address": "FAjy79ncahjN7kMQZsowwRK3mhXTnc3bPHkX3HxUv8y6",
       "label": "gmgn-5",
-      "note": "tags=bullx|kol|arbitrager|wash_trader|bluechip_owner|padre|axiom buys=4 tokens=3 volumeUsd=10"
+      "note": "tags=kol|arbitrager|axiom|padre buys=5 tokens=3 volumeUsd=92"
     },
     {
-      "address": "8PQxd6VmfGPMyg8WPnfkT9jUTmtE7UsnDmvBKXeAVP9z",
+      "address": "ABwDzRyzBWuYGje4uoe1B9LNYgrASuB4wwh73JkFfiEU",
       "label": "gmgn-6",
-      "note": "tags=axiom buys=4 tokens=2 volumeUsd=833"
+      "note": "tags=gmgn|axiom|padre|trojan|fomo|smart_degen buys=3 tokens=3 volumeUsd=72"
     },
     {
-      "address": "6KqACbASiR2mnY4ewFJ8RnssH6q8mQCRaJn7DdvaRf1S",
+      "address": "AVjEtg2ECYKXYeqdRQXvaaAZBjfTjYuSMTR4WLhKoeQN",
       "label": "gmgn-7",
-      "note": "tags=photon|arbitrager|axiom buys=4 tokens=2 volumeUsd=390"
+      "note": "tags=kol|wash_trader|arbitrager|top_followed|top_renamed|axiom buys=8 tokens=2 volumeUsd=856"
     },
     {
-      "address": "7unxwWZyxLpn7AUEVdg6zfduTFQiBM2Cy7EGPohNf7q5",
+      "address": "66umxBqsomdEZ4cAjpzHQKyj5VwfLoRfnQz8h4WDs36U",
       "label": "gmgn-8",
-      "note": "tags=smart_degen|axiom buys=4 tokens=2 volumeUsd=482"
+      "note": "tags=kol|arbitrager|gmgn_go|gmgn buys=4 tokens=2 volumeUsd=14"
     },
     {
-      "address": "BSJvnfcgt8D2ne4o76hvZEzzvqoV1Eczf18bjWXS7FCZ",
+      "address": "DYAn4XpAkN5mhiXkRB7dGq4Jadnx6XYgu8L5b3WGhbrt",
       "label": "gmgn-9",
-      "note": "tags=fresh_wallet|smart_degen buys=2 tokens=2 volumeUsd=327"
+      "note": "tags=trojan|kol|app_smart_money|arbitrager|wash_trader|padre|top_followed|top_renamed|axiom buys=4 tokens=2 volumeUsd=1616"
     },
     {
-      "address": "o3yScxBj6obMSNAUMwrPB3NcqMuxjL5RzCDZphhMc7D",
+      "address": "7JVQMwRj82STgsG57spj6vpE6XY3RqG8B64PczVc7jJr",
       "label": "gmgn-10",
-      "note": "tags=trojan|arbitrager buys=2 tokens=2 volumeUsd=225"
+      "note": "tags=- buys=2 tokens=2 volumeUsd=454"
     },
     {
-      "address": "8vLYnykbvqqAcUSwtqSenHYZo8huboMJeLcZQiz3Etp5",
+      "address": "9mRwp4SVQd2BQyj1rdh61qxia51AnSNa9JjqRy8a36LU",
       "label": "gmgn-11",
-      "note": "tags=- buys=2 tokens=2 volumeUsd=314"
+      "note": "tags=axiom buys=2 tokens=2 volumeUsd=284"
     },
     {
-      "address": "3VJqPsSKDYG8LAFekJiexpxsxmYASsV19AG4wEbMTzJN",
+      "address": "AwDAD5VkxpKL3fhTcsxWCTe8kfbbL8LgE4QSB76LwpLU",
       "label": "gmgn-12",
-      "note": "tags=- buys=2 tokens=2 volumeUsd=18"
+      "note": "tags=axiom buys=2 tokens=2 volumeUsd=298"
     },
     {
-      "address": "4cgRqMDwBMYy74dCWzm7c462EJ7m6MqH2EQaHBo2cvo1",
+      "address": "CxWRfadzmKT3vQtX76UXcHVqTd2GrMWuMMNi2jHAVrz4",
       "label": "gmgn-13",
-      "note": "tags=- buys=2 tokens=2 volumeUsd=50"
+      "note": "tags=arbitrager|bluechip_owner|gmgn|axiom buys=2 tokens=2 volumeUsd=162"
     },
     {
-      "address": "Ftv1oMrVVM8sryA3cWPDWdY38necRurnu9P7cRsE1ujd",
+      "address": "Eq7kXPwxF5qZZjjgTZ3BaEAgH2uMFvZtYi9yeLRHafeA",
       "label": "gmgn-14",
-      "note": "tags=smart_degen buys=2 tokens=2 volumeUsd=198"
+      "note": "tags=arbitrager|bluechip_owner|gmgn|axiom buys=2 tokens=2 volumeUsd=184"
+    },
+    {
+      "address": "8gV31ab8mT4N4wKdu4rWNA6GgfZtuJtimtvVJrMaH13U",
+      "label": "gmgn-15",
+      "note": "tags=arbitrager|bluechip_owner|gmgn|axiom buys=2 tokens=2 volumeUsd=171"
+    },
+    {
+      "address": "E8DdM7FCX3hzf5XMQp9jhSe7S8L3d6NHjabuzNkAvXK",
+      "label": "gmgn-16",
+      "note": "tags=arbitrager|axiom buys=2 tokens=2 volumeUsd=172"
     }
   ]
 }
