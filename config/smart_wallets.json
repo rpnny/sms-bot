@@ -1,5 +1,5 @@
 {
-  "_comment": "last auto-refresh: 2026-11-09T09:10:58.084Z — 50 existing + 14 added, total 50",
+  "_comment": "last auto-refresh: 2026-11-16T09:01:37.744Z — 50 existing + 8 added, total 50",
   "wallets": [
     {
       "address": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
@@ -68,46 +68,6 @@
     {
       "address": "HfN9JFxwS89fERT8of2dt1it6G3P2ia5sJc5J8GkwU5k",
       "label": "wallet-17"
-    },
-    {
-      "address": "HvuphGmz1zy9zdFni5Lk8iGPLEhd84v8hndD9DoWpqpq",
-      "label": "auto-2026-10-26-11",
-      "note": "tags=launchpad_smart|smart_degen buys=2 tokens=2 volumeUsd=401"
-    },
-    {
-      "address": "9NXNywh7n8d8ihgUY2FcJn9hEPwXkYCdLyBdbFiDm4rs",
-      "label": "auto-2026-10-26-12",
-      "note": "tags=smart_degen buys=2 tokens=2 volumeUsd=128"
-    },
-    {
-      "address": "5ES6bm5MK3nQc2YRxKZrWowVjS1BVKT7657RNm67NW4s",
-      "label": "auto-2026-10-26-13",
-      "note": "tags=smart_degen buys=2 tokens=2 volumeUsd=101"
-    },
-    {
-      "address": "6j7YuVT3U8u3hnfZJSZKPXtwN8YTtfrew1rqGs8NWLf1",
-      "label": "auto-2026-10-26-14",
-      "note": "tags=smart_degen|launchpad_smart buys=2 tokens=2 volumeUsd=338"
-    },
-    {
-      "address": "13cLF4ZHH7X977o5kdXJ3t6dCdetcijEcNm34s6d4r3W",
-      "label": "auto-2026-10-26-15",
-      "note": "tags=smart_degen buys=2 tokens=2 volumeUsd=298"
-    },
-    {
-      "address": "DHDhS1jUa1PkJmkqNqAnAzYYfC4y2Xkc5TpKUWKGMaSe",
-      "label": "auto-2026-10-26-16",
-      "note": "tags=bullx|smart_degen|trojan|gmgn buys=2 tokens=2 volumeUsd=202"
-    },
-    {
-      "address": "J7dnRrojUzAsertqHSEBcxhSzYYEfG8jNUZ8P9bpqYzo",
-      "label": "auto-2026-10-26-17",
-      "note": "tags=kol|gmgn buys=2 tokens=2 volumeUsd=0"
-    },
-    {
-      "address": "97K6nsFhBWDKwQf6heDDhDtsCRC4779LPHSFZkc2zqK4",
-      "label": "auto-2026-11-02-1",
-      "note": "tags=kol|wash_trader|gmgn_go|arbitrager|gmgn buys=55 tokens=5 volumeUsd=98"
     },
     {
       "address": "72tAZjqymv4J2KHDPd3rzFkPL78tj556K32BJgBmBu5D",
@@ -233,6 +193,46 @@
       "address": "E8DdM7FCX3hzf5XMQp9jhSe7S8L3d6NHjabuzNkAvXK",
       "label": "auto-2026-11-09-14",
       "note": "tags=arbitrager|axiom buys=2 tokens=2 volumeUsd=172"
+    },
+    {
+      "address": "9iaawVBEsFG35PSwd4PahwT8fYNQe9XYuRdWm872dUqY",
+      "label": "auto-2026-11-16-1",
+      "note": "tags=kol|arbitrager|padre|top_followed|top_renamed|axiom buys=26 tokens=18 volumeUsd=646"
+    },
+    {
+      "address": "4AHgEkTsGqY77qtde4UJn9yZCrbGcM7UM3vjT3qM4G5H",
+      "label": "auto-2026-11-16-2",
+      "note": "tags=axiom|bullx|kol|arbitrager|padre buys=6 tokens=6 volumeUsd=845"
+    },
+    {
+      "address": "2w85VLX4W4qm8SPS7UJ35XwKZuLiNEeJr9MGzArKXkBF",
+      "label": "auto-2026-11-16-3",
+      "note": "tags=trojan|arbitrager|padre buys=4 tokens=3 volumeUsd=210"
+    },
+    {
+      "address": "7HmkKn8P6aZSMg7jn9esjdPQ9cBqg9LQgNECzoDeJiGQ",
+      "label": "auto-2026-11-16-4",
+      "note": "tags=padre|axiom buys=3 tokens=3 volumeUsd=426"
+    },
+    {
+      "address": "4ghKVm4Yvdzbh4juP6vjNjifeKG1aoeYkQgHrFFwnaZW",
+      "label": "auto-2026-11-16-5",
+      "note": "tags=fresh_wallet|smart_degen|padre buys=2 tokens=2 volumeUsd=482"
+    },
+    {
+      "address": "A13KNkoE4BWiEm1xY5bnaZKYX9MC5tEGbNvQAK1jSxvm",
+      "label": "auto-2026-11-16-6",
+      "note": "tags=photon buys=2 tokens=2 volumeUsd=39"
+    },
+    {
+      "address": "C9H2tRC9aY7ZNgfYaq9ZCvLcG5RsUXY1A8szpSnrWiAZ",
+      "label": "auto-2026-11-16-7",
+      "note": "tags=- buys=2 tokens=2 volumeUsd=282"
+    },
+    {
+      "address": "AeLaMjzxErZt4drbWVWvcxpVyo8p94xu5vrg41eZPFe3",
+      "label": "auto-2026-11-16-8",
+      "note": "tags=kol|gmgn|gmgn_go|arbitrager|padre|axiom buys=2 tokens=2 volumeUsd=282"
     }
   ]
 }
